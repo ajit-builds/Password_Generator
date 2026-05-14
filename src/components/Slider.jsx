@@ -15,6 +15,7 @@ function Slider({ length, setLength }) {
 
         onChange={(e) =>
           setLength(e.target.value)
+          
         }
       />
 
